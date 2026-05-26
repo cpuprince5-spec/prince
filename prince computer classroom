@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Computer Classroom</title>
+
+    <style>
+        body{
+            margin:0;
+            font-family:Arial, sans-serif;
+            background:#f4f4f4;
+        }
+
+        header{
+            background:#222;
+            color:white;
+            text-align:center;
+            padding:20px;
+        }
+
+        nav{
+            background:#333;
+            padding:10px;
+            text-align:center;
+        }
+
+        nav a{
+            color:gold;
+            text-decoration:none;
+            margin:15px;
+        }
+
+        section{
+            padding:20px;
+        }
+
+        .card{
+            background:black;
+            color:white;
+            padding:20px;
+            margin:15px 0;
+            border-radius:10px;
+            box-shadow:0 0 10px rgba(0,0,0,0.1);
+        }
+
+        footer{
+            background:#222;
+            color:gold;
+            text-align:center;
+            padding:15px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Computer Classroom</h1>
+    <p>Learn Computer Hardware and Software</p>
+</header>
+
+<nav>
+    <a href="#about">Introduction</a>
+    <a href="#hardware">Hardware</a>
+    <a href="#software">Software</a>
+    <a href="#contact">Summary</a>
+</nav>
+
+<section id="about">
+    <div class="card">
+        <h2>Introduction to Computers</h2>
+        <p>
+            A computer is an electronic device that accepts data, processes it,
+            stores it, and produces information. Computers are made up of two
+            main components: Hardware and Software.
+        </p>
+    </div>
+</section>
+
+<section id="hardware">
+    <div class="card">
+        <h2>Computer Hardware</h2>
+
+        <h3>What is Hardware?</h3>
+        <p>
+            Hardware refers to the physical parts of a computer that can be seen and touched.
+        </p>
+
+        <h3>Examples of Hardware</h3>
+        <ul>
+            <li>Monitor</li>
+            <li>Keyboard</li>
+            <li>Mouse</li>
+            <li>System Unit</li>
+            <li>Printer</li>
+            <li>Scanner</li>
+        </ul>
+    </div>
+</section>
+
+<section id="software">
+    <div class="card">
+        <h2>Computer Software</h2>
+
+        <h3>What is Software?</h3>
+        <p>
+            Software refers to the programs and instructions that tell a computer what to do.
+        </p>
+
+        <h3>Types of Software</h3>
+
+        <h4>1. System Software</h4>
+        <ul>
+            <li>Windows</li>
+            <li>Linux</li>
+            <li>macOS</li>
+        </ul>
+
+        <h4>2. Application Software</h4>
+        <ul>
+            <li>Microsoft Word</li>
+            <li>Microsoft Excel</li>
+            <li>Google Chrome</li>
+            <li>Adobe Photoshop</li>
+        </ul>
+    </div>
+</section>
+
+<section id="contact">
+    <div class="card">
+        <h2>Summary</h2>
+        <p>
+            Hardware represents the physical components of a computer, while software
+            represents the programs that run on the hardware. Both work together to
+            make a computer functional.
+        </p>
+    </div>
+</section>
+
+<footer>
+    <p>&copy; 2026 Computer Classroom. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
